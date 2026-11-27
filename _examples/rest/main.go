@@ -171,7 +171,7 @@ func CreateArticle(w http.ResponseWriter, r *http.Request) {
 // if we made it this far, the Article must be on the context. In case
 // its not due to a bug, then it will panic, and our Recoverer will save us.
 func GetArticle(w http.ResponseWriter, r *http.Request) {
-	// Assume if we've reach this far, we can access the article
+	// Assume if we've reached this far, we can access the article
 	// context because this handler is a child of the ArticleCtx
 	// middleware. The worst case, the recoverer middleware will save us.
 	article := r.Context().Value("article").(*Article)
@@ -201,7 +201,7 @@ func UpdateArticle(w http.ResponseWriter, r *http.Request) {
 func DeleteArticle(w http.ResponseWriter, r *http.Request) {
 	var err error
 
-	// Assume if we've reach this far, we can access the article
+	// Assume if we've reached this far, we can access the article
 	// context because this handler is a child of the ArticleCtx
 	// middleware. The worst case, the recoverer middleware will save us.
 	article := r.Context().Value("article").(*Article)
