@@ -15,7 +15,7 @@ var (
 	LogEntryCtxKey = &contextKey{"LogEntry"}
 
 	// DefaultLogger is called by the Logger middleware handler to log each request.
-	// Its made a package-level variable so that it can be reconfigured for custom
+	// It's made a package-level variable so that it can be reconfigured for custom
 	// logging configurations.
 	DefaultLogger func(next http.Handler) http.Handler
 )
